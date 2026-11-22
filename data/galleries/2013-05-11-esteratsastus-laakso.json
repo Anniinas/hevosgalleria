@@ -8,21 +8,29 @@
   "credit": "Tilli (VRL-00406)",
   "entries": [
     {
-      "horse": "2013-05-11-esteratsastus-laakso-a",
+      "horse": "mary-poppins",
       "number": "",
       "colorDesc": "Ruskeanvalkoinen kirjava, vaalea häntä",
-      "notes": "Porsche-logollinen musta satulahuopa. Voi olla sama hevonen kuin BN tai BP (toinen kamera).",
+      "notes": "Yhdistetty käyttäjän tunnistuksella (vanhat rivit Hevonen 1, 63, 65). Porsche-logollinen musta satulahuopa. Kuvat 09977–09979. Ratsastajalla punainen solmio.",
       "images": [
         ["DSC00001.jpg","l"],
         ["DSC00002.jpg","l"],
         ["DSC00003.jpg","h","v"],
         ["DSC00095.jpg","-"],
         ["DSC00096.jpg","-"],
-        ["DSC00108.jpg","-"]
+        ["DSC00108.jpg","-"],
+        ["DSC09977.jpg","k"],
+        ["DSC09978.jpg","k"],
+        ["DSC09979.jpg","k"],
+        ["DSC09990.jpg","l"],
+        ["DSC09992.jpg","l"],
+        ["DSC09996.jpg","l"],
+        ["DSC09997.jpg","l"],
+        ["DSC09998.jpg","l"]
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-b",
+      "horse": "irish-coffee-ii",
       "number": "",
       "colorDesc": "Enimmäkseen valkoinen, ruskeat laikut päässä ja kyljissä, vaalea harja",
       "notes": "Satulahuovassa teksti \"Irish Coffee II\" (kuva 00004) – mahdollisesti hevosen nimi.",
@@ -45,7 +53,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-c",
+      "horse": "usis-van-het-overlede-goed",
       "number": "",
       "colorDesc": "Tumma omenakimo, vaalea harja",
       "notes": "Musta KWPN-tyylinen satulahuopa, ratsastajalla vaalea kypärä.",
@@ -68,7 +76,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-d",
+      "horse": "miks-wonder",
       "number": "",
       "colorDesc": "Vaalea ruunikko, mustat jouhet",
       "notes": "Ruskea satula ja ruskea huopa.",
@@ -84,7 +92,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-e",
+      "horse": "primo-baggio-e",
       "number": "117",
       "colorDesc": "Tummanruunikko, mustat jouhet",
       "notes": "Numero 117 suitsissa (kuva 00058). Sininen satulahuopa, lampaantaljapehmuste.",
@@ -100,14 +108,11 @@
         ["DSC00056.jpg","l"],
         ["DSC00057.jpg","l"],
         ["DSC00058.jpg","-"],
-        ["DSC00059.jpg","h","v"],
-        ["DSC00105.jpg","-"],
-        ["DSC00106.jpg","-"],
-        ["DSC00107.jpg","-"]
+        ["DSC00059.jpg","h","v"]
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-f",
+      "horse": "henna-vh-franciscushof",
       "number": "",
       "colorDesc": "Ruunikko, pinkit suojat",
       "notes": "Valkoinen/punainen satulahuopa.",
@@ -129,7 +134,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-g",
+      "horse": "hietje",
       "number": "132",
       "colorDesc": "Lähes valkoinen kimo",
       "notes": "Numero 132 suitsissa (kuva 00097). Sininen satulahuopa.",
@@ -151,31 +156,46 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-h",
+      "horse": "uhi",
       "number": "",
       "colorDesc": "Rautias, leveä läsi",
-      "notes": "Vain palkintojenjaon lähikuvat (00101–00102).",
+      "notes": "Yhdistetty käyttäjän tunnistuksella (vanhat rivit Hevonen 8, 59). Vain palkintojenjaon lähikuvat (00101–00102). Kuvat 09929–09942.",
       "images": [
         ["DSC00101.jpg","-"],
-        ["DSC00102.jpg","-"]
+        ["DSC00102.jpg","-"],
+        ["DSC09929.jpg","l"],
+        ["DSC09930.jpg","l"],
+        ["DSC09932.jpg","l"],
+        ["DSC09934.jpg","l"],
+        ["DSC09936.jpg","l"],
+        ["DSC09937.jpg","l"],
+        ["DSC09938.jpg","l"],
+        ["DSC09939.jpg","l"],
+        ["DSC09941.jpg","-"],
+        ["DSC09942.jpg","h","v"]
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-l",
+      "horse": "sir-vihtory",
       "number": "",
       "colorDesc": "Valkoinen kimo, vaalea harja",
-      "notes": "Vain palkintojenjaon lähikuvat (00109–00111, keltainen ruusuke). Voi olla G tai I.",
+      "notes": "Yhdistetty käyttäjän tunnistuksella (vanhat rivit Hevonen 9, 50). Vain palkintojenjaon lähikuvat (00109–00111, keltainen ruusuke). Voi olla G tai I. Kuvat 09827–09834.",
       "images": [
         ["DSC00109.jpg","-"],
         ["DSC00110.jpg","-"],
-        ["DSC00111.jpg","-"]
+        ["DSC00111.jpg","-"],
+        ["DSC09827.jpg","l"],
+        ["DSC09831.jpg","l"],
+        ["DSC09832.jpg","l"],
+        ["DSC09833.jpg","l"],
+        ["DSC09834.jpg","h"]
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-i",
+      "horse": "parkroe-henry",
       "number": "",
       "colorDesc": "Valkoinen kimo",
-      "notes": "Vaaleansininen satulahuopa ja korvahuppu. Voi olla sama hevonen kuin AV (toinen kamera).",
+      "notes": "Vaaleansininen satulahuopa ja korvahuppu.",
       "images": [
         ["DSC00112.jpg","l"],
         ["DSC00113.jpg","l"],
@@ -189,7 +209,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-j",
+      "horse": "s-w-partytime",
       "number": "125",
       "colorDesc": "Lähes musta tummanruunikko",
       "notes": "Numero 125 suitsissa (kuva 00127). Pinkit suojat, ruskea korvahuppu.",
@@ -201,7 +221,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-k",
+      "horse": "onslow",
       "number": "",
       "colorDesc": "Omenakimo",
       "notes": "Turkoosi satulahuopa. Rintaremmissä nelinumeroinen lappu (00130), ei luettavissa varmasti.",
@@ -236,7 +256,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-o",
+      "horse": "brisandro",
       "number": "",
       "colorDesc": "Tumma ruskeanvalkoinen kirjava, läsi",
       "notes": "Tummansininen satulahuopa. Suitsissa lappu (00157), ei luettavissa varmasti.",
@@ -263,25 +283,17 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-p",
+      "horse": "almond-ii",
       "number": "",
       "colorDesc": "Ruunikko",
-      "notes": "Kuvat 00170–00175.",
+      "notes": "Yhdistetty käyttäjän tunnistuksella (vanhat rivit Hevonen 15, 16). Kuvat 00170–00175. Kuvat 00178–00187.",
       "images": [
         ["DSC00170.jpg","k"],
         ["DSC00171.jpg","l"],
         ["DSC00172.jpg","l"],
         ["DSC00173.jpg","l"],
         ["DSC00174.jpg","-"],
-        ["DSC00175.jpg","h"]
-      ]
-    },
-    {
-      "horse": "2013-05-11-esteratsastus-laakso-q",
-      "number": "",
-      "colorDesc": "Ruunikko, tähti",
-      "notes": "Kuvat 00178–00187.",
-      "images": [
+        ["DSC00175.jpg","h"],
         ["DSC00178.jpg","l"],
         ["DSC00179.jpg","l"],
         ["DSC00180.jpg","l"],
@@ -292,18 +304,39 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-r",
+      "horse": "troye",
       "number": "",
       "colorDesc": "Vaalea ruunikko",
-      "notes": "Vain kolme kuvaa (00188–00190), voi olla sama kuin Q.",
+      "notes": "Yhdistetty käyttäjän tunnistuksella (vanhat rivit Hevonen 17, 19, 44). Kuvat 00205–00217. Vain palkintojenjaon lähikuvat (keltainen ruusuke).",
       "images": [
         ["DSC00188.jpg","r"],
         ["DSC00189.jpg","r"],
-        ["DSC00190.jpg","r"]
+        ["DSC00190.jpg","r"],
+        ["DSC00205.jpg","l"],
+        ["DSC00206.jpg","l"],
+        ["DSC00208.jpg","-"],
+        ["DSC00209.jpg","h"],
+        ["DSC00211.jpg","r"],
+        ["DSC00212.jpg","l"],
+        ["DSC00214.jpg","l"],
+        ["DSC00216.jpg","l"],
+        ["DSC00217.jpg","h","v"],
+        ["DSC00218.jpg","h"],
+        ["DSC00523.jpg","-"],
+        ["DSC00524.jpg","-"],
+        ["DSC00525.jpg","-"],
+        ["DSC00526.jpg","-"],
+        ["DSC00527.jpg","-"],
+        ["DSC00530.jpg","-"],
+        ["DSC00531.jpg","-"],
+        ["DSC00532.jpg","-"],
+        ["DSC00533.jpg","-"],
+        ["DSC00534.jpg","-"],
+        ["DSC00535.jpg","-"]
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-s",
+      "horse": "goldencoast-emmanuelle",
       "number": "",
       "colorDesc": "Tummanruunikko",
       "notes": "Tummansininen logohuopa.",
@@ -319,29 +352,11 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-t",
-      "number": "",
-      "colorDesc": "Ruunikko, läsi",
-      "notes": "Kuvat 00205–00217.",
-      "images": [
-        ["DSC00205.jpg","l"],
-        ["DSC00206.jpg","l"],
-        ["DSC00208.jpg","-"],
-        ["DSC00209.jpg","h"],
-        ["DSC00211.jpg","r"],
-        ["DSC00212.jpg","l"],
-        ["DSC00214.jpg","l"],
-        ["DSC00216.jpg","l"],
-        ["DSC00217.jpg","h","v"]
-      ]
-    },
-    {
-      "horse": "2013-05-11-esteratsastus-laakso-u",
+      "horse": "liberty-girl-vw",
       "number": "",
       "colorDesc": "Tummanruunikko",
       "notes": "Ratsastajalla turvaliivi.",
       "images": [
-        ["DSC00218.jpg","h"],
         ["DSC00219.jpg","-"],
         ["DSC00221.jpg","h"],
         ["DSC00222.jpg","l"],
@@ -349,7 +364,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-v",
+      "horse": "kwatar-van-orchid-s",
       "number": "",
       "colorDesc": "Rautias, läsi",
       "notes": "Tummansininen satulahuopa.",
@@ -367,7 +382,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-w",
+      "horse": "golden-heart-swe",
       "number": "047",
       "colorDesc": "Voikko, mustat jouhet ja sääret",
       "notes": "Numero 047 suitsissa (kuva 00251). Violetti huopa.",
@@ -389,7 +404,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-x",
+      "horse": "urci",
       "number": "",
       "colorDesc": "Rautias, läsi",
       "notes": "Pinkkireunainen huopa.",
@@ -409,10 +424,10 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-y",
+      "horse": "jovani-ter-leen",
       "number": "",
       "colorDesc": "Ruunikko",
-      "notes": "Vaalea satulahuopa.",
+      "notes": "Yhdistetty käyttäjän tunnistuksella (vanhat rivit Hevonen 24, 42). Vaalea satulahuopa. Vain palkintojenjaon lähikuvat (valkoinen ruusuke).",
       "images": [
         ["DSC00277.jpg","l"],
         ["DSC00278.jpg","l"],
@@ -424,11 +439,19 @@
         ["DSC00285.jpg","l"],
         ["DSC00286.jpg","h","v"],
         ["DSC00287.jpg","l"],
-        ["DSC00288.jpg","h","v"]
+        ["DSC00288.jpg","h","v"],
+        ["DSC00510.jpg","-"],
+        ["DSC00511.jpg","-"],
+        ["DSC00512.jpg","-"],
+        ["DSC00513.jpg","-"],
+        ["DSC00514.jpg","-"],
+        ["DSC00515.jpg","-"],
+        ["DSC00516.jpg","-"],
+        ["DSC00517.jpg","-"]
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-z",
+      "horse": "pola",
       "number": "",
       "colorDesc": "Ruunikko",
       "notes": "Pinkki satulahuopa ja korvahuppu.",
@@ -444,7 +467,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-aa",
+      "horse": "goldencoast-ultimate",
       "number": "",
       "colorDesc": "Tummanruunikko",
       "notes": "Tummansininen huopa.",
@@ -463,7 +486,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-ab",
+      "horse": "houdringe-s-gracia",
       "number": "",
       "colorDesc": "Päivänkilo, vaalea harja ja häntä",
       "notes": "Punaiset pintelit, navy-korvahuppu.",
@@ -484,23 +507,15 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-ac",
+      "horse": "agilo",
       "number": "",
       "colorDesc": "Ruunikko",
-      "notes": "Kuvat 00336–00339.",
+      "notes": "Yhdistetty käyttäjän tunnistuksella (vanhat rivit Hevonen 28, 29). Kuvat 00336–00339. Kuvat 00341–00345.",
       "images": [
         ["DSC00336.jpg","l"],
         ["DSC00337.jpg","l"],
         ["DSC00338.jpg","-"],
-        ["DSC00339.jpg","h"]
-      ]
-    },
-    {
-      "horse": "2013-05-11-esteratsastus-laakso-ad",
-      "number": "",
-      "colorDesc": "Ruunikko",
-      "notes": "Kuvat 00341–00345.",
-      "images": [
+        ["DSC00339.jpg","h"],
         ["DSC00341.jpg","l"],
         ["DSC00342.jpg","l"],
         ["DSC00343.jpg","l"],
@@ -508,10 +523,10 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-ae",
+      "horse": "karlos-v-d-leeuwerkhoeve",
       "number": "",
       "colorDesc": "Ruunikko, läsi",
-      "notes": "Ruskea satulahuopa logolla.",
+      "notes": "Yhdistetty käyttäjän tunnistuksella (vanhat rivit Hevonen 30, 41, 43). Ruskea satulahuopa logolla. Vain palkintojenjaon lähikuvat (sininen ruusuke). Vain palkintojenjaon lähikuvat (sininen ruusuke).",
       "images": [
         ["DSC00346.jpg","r"],
         ["DSC00347.jpg","r"],
@@ -528,11 +543,17 @@
         ["DSC00362.jpg","r"],
         ["DSC00363.jpg","r"],
         ["DSC00364.jpg","l"],
-        ["DSC00365.jpg","h","v"]
+        ["DSC00365.jpg","h","v"],
+        ["DSC00507.jpg","-"],
+        ["DSC00508.jpg","-"],
+        ["DSC00509.jpg","-"],
+        ["DSC00518.jpg","-"],
+        ["DSC00519.jpg","-"],
+        ["DSC00520.jpg","-"]
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-ag",
+      "horse": "sisco",
       "number": "133",
       "colorDesc": "Valkoinen kimo",
       "notes": "Numero 133 suitsissa (kuva 00369). Sininen satulahuopa.",
@@ -550,7 +571,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-ah",
+      "horse": "rockstar",
       "number": "123",
       "colorDesc": "Ruunikko",
       "notes": "Numero 123 rintaremmissä (kuva 00380). Ratsastajana poika.",
@@ -572,7 +593,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-ai",
+      "horse": "piotr",
       "number": "",
       "colorDesc": "Ruunikko",
       "notes": "Lampaantaljapehmuste, tummansininen huopa.",
@@ -592,7 +613,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-aj",
+      "horse": "santa-chanel",
       "number": "127",
       "colorDesc": "Tummanruunikko",
       "notes": "Numero 127 rintaremmissä (kuva 00411).",
@@ -606,7 +627,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-ak",
+      "horse": "ohana-becksham",
       "number": "102",
       "colorDesc": "Ruunikko",
       "notes": "Numero 102 suitsissa (kuva 00420).",
@@ -622,7 +643,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-al",
+      "horse": "spawn",
       "number": "136",
       "colorDesc": "Rautias",
       "notes": "Numero 136 suitsissa (kuva 00431).",
@@ -642,7 +663,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-am",
+      "horse": "dollar-ii",
       "number": "",
       "colorDesc": "Rautias, vaalea häntä",
       "notes": "Harmaa korvahuppu.",
@@ -665,7 +686,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-an",
+      "horse": "baklan",
       "number": "",
       "colorDesc": "Valkoinen kimo",
       "notes": "Kuvat 00461–00474.",
@@ -681,7 +702,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-ao",
+      "horse": "hoppenhof-s-zoe",
       "number": "",
       "colorDesc": "Ruunikko",
       "notes": "Punainen satulahuopa.",
@@ -696,7 +717,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-ap",
+      "horse": "tullibards-piaf",
       "number": "",
       "colorDesc": "Omenakimo",
       "notes": "Pinkki satulahuopa.",
@@ -721,64 +742,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-aq",
-      "number": "",
-      "colorDesc": "Ruunikko, läsi",
-      "notes": "Vain palkintojenjaon lähikuvat (sininen ruusuke).",
-      "images": [
-        ["DSC00507.jpg","-"],
-        ["DSC00508.jpg","-"],
-        ["DSC00509.jpg","-"]
-      ]
-    },
-    {
-      "horse": "2013-05-11-esteratsastus-laakso-ar",
-      "number": "",
-      "colorDesc": "Ruunikko",
-      "notes": "Vain palkintojenjaon lähikuvat (valkoinen ruusuke).",
-      "images": [
-        ["DSC00510.jpg","-"],
-        ["DSC00511.jpg","-"],
-        ["DSC00512.jpg","-"],
-        ["DSC00513.jpg","-"],
-        ["DSC00514.jpg","-"],
-        ["DSC00515.jpg","-"],
-        ["DSC00516.jpg","-"],
-        ["DSC00517.jpg","-"]
-      ]
-    },
-    {
-      "horse": "2013-05-11-esteratsastus-laakso-as",
-      "number": "",
-      "colorDesc": "Kirkas ruunikko, läsi",
-      "notes": "Vain palkintojenjaon lähikuvat (sininen ruusuke).",
-      "images": [
-        ["DSC00518.jpg","-"],
-        ["DSC00519.jpg","-"],
-        ["DSC00520.jpg","-"]
-      ]
-    },
-    {
-      "horse": "2013-05-11-esteratsastus-laakso-at",
-      "number": "",
-      "colorDesc": "Ruunikko, leveä läsi",
-      "notes": "Vain palkintojenjaon lähikuvat (keltainen ruusuke).",
-      "images": [
-        ["DSC00523.jpg","-"],
-        ["DSC00524.jpg","-"],
-        ["DSC00525.jpg","-"],
-        ["DSC00526.jpg","-"],
-        ["DSC00527.jpg","-"],
-        ["DSC00530.jpg","-"],
-        ["DSC00531.jpg","-"],
-        ["DSC00532.jpg","-"],
-        ["DSC00533.jpg","-"],
-        ["DSC00534.jpg","-"],
-        ["DSC00535.jpg","-"]
-      ]
-    },
-    {
-      "horse": "2013-05-11-esteratsastus-laakso-au",
+      "horse": "a-s-reina",
       "number": "001",
       "colorDesc": "Tummanruunikko",
       "notes": "Numero 001 suitsissa (kuva 09769). Pinkki huopa.",
@@ -790,10 +754,10 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-av",
+      "horse": "laeryds-opal",
       "number": "",
       "colorDesc": "Valkoinen kimo",
-      "notes": "Vaaleansininen huopa. Voi olla sama kuin I.",
+      "notes": "Vaaleansininen huopa.",
       "images": [
         ["DSC09779.jpg","l"],
         ["DSC09781.jpg","l"],
@@ -806,7 +770,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-aw",
+      "horse": "sonja-iv",
       "number": "",
       "colorDesc": "Musta",
       "notes": "Pinkki satulahuopa.",
@@ -821,7 +785,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-ax",
+      "horse": "hannelore-ii",
       "number": "055",
       "colorDesc": "Rautias, läsi",
       "notes": "Numero 055 rintaremmissä (kuva 09813).",
@@ -836,7 +800,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-ay",
+      "horse": "saskia",
       "number": "128",
       "colorDesc": "Rautias, läsi, vaalea harja",
       "notes": "Numero 128 suitsissa (kuvat 09823, 09844).",
@@ -857,20 +821,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-az",
-      "number": "",
-      "colorDesc": "Valkoinen kimo",
-      "notes": "Kuvat 09827–09834. Voi olla sama kuin BD.",
-      "images": [
-        ["DSC09827.jpg","l"],
-        ["DSC09831.jpg","l"],
-        ["DSC09832.jpg","l"],
-        ["DSC09833.jpg","l"],
-        ["DSC09834.jpg","h"]
-      ]
-    },
-    {
-      "horse": "2013-05-11-esteratsastus-laakso-bb",
+      "horse": "sky-iii",
       "number": "",
       "colorDesc": "Rautias, läsi",
       "notes": "Sininen korvahuppu.",
@@ -882,7 +833,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-bc",
+      "horse": "synogarlica",
       "number": "",
       "colorDesc": "Ruunikko, valkoiset sukat",
       "notes": "Tummansininen huopa.",
@@ -894,10 +845,10 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-bd",
+      "horse": "munsboro-woodpark",
       "number": "",
       "colorDesc": "Valkoinen kimo",
-      "notes": "Tummansininen huopa. Voi olla sama kuin AZ.",
+      "notes": "Tummansininen huopa.",
       "images": [
         ["DSC09859.jpg","l"],
         ["DSC09860.jpg","l"],
@@ -912,7 +863,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-be",
+      "horse": "sharara-samba",
       "number": "",
       "colorDesc": "Ruunikko",
       "notes": "Suitsissa lappu (09878), mahdollisesti 129, ei varmistettu.",
@@ -925,7 +876,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-bf",
+      "horse": "tiramisu-v-d-waterhoeve",
       "number": "",
       "colorDesc": "Musta",
       "notes": "Ratsastajalla kirkkaansininen takki, turkoosit suojat.",
@@ -944,7 +895,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-bg",
+      "horse": "robinson",
       "number": "122",
       "colorDesc": "Tummanruunikko",
       "notes": "Numero 122 jalustinhihnassa (kuva 09892).",
@@ -961,7 +912,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-bh",
+      "horse": "munsboro-go-west",
       "number": "",
       "colorDesc": "Rautias, mahdollisesti päistärikkö",
       "notes": "Navy-korvahuppu.",
@@ -974,11 +925,14 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-bi",
+      "horse": "southernfields-el-nona",
       "number": "135",
       "colorDesc": "Ruunikko",
       "notes": "Numero 135 suitsissa (kuva 09927). Vaalea satulahuopa.",
       "images": [
+        ["DSC00105.jpg","-"],
+        ["DSC00106.jpg","-"],
+        ["DSC00107.jpg","-"],
         ["DSC09917.jpg","r"],
         ["DSC09920.jpg","l"],
         ["DSC09921.jpg","l"],
@@ -991,25 +945,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-bj",
-      "number": "",
-      "colorDesc": "Rautias, läsi",
-      "notes": "Kuvat 09929–09942.",
-      "images": [
-        ["DSC09929.jpg","l"],
-        ["DSC09930.jpg","l"],
-        ["DSC09932.jpg","l"],
-        ["DSC09934.jpg","l"],
-        ["DSC09936.jpg","l"],
-        ["DSC09937.jpg","l"],
-        ["DSC09938.jpg","l"],
-        ["DSC09939.jpg","l"],
-        ["DSC09941.jpg","-"],
-        ["DSC09942.jpg","h","v"]
-      ]
-    },
-    {
-      "horse": "2013-05-11-esteratsastus-laakso-bk",
+      "horse": "turfhorst-royal-rose",
       "number": "147",
       "colorDesc": "Tummanrautias",
       "notes": "Numero 147 suitsissa (kuva 09943). Violetti satulahuopa.",
@@ -1030,7 +966,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-bl",
+      "horse": "fangorn",
       "number": "",
       "colorDesc": "Ruunikko",
       "notes": "Tummansininen huopa, ratsastajalla vihreä raita hihassa.",
@@ -1046,7 +982,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-bm",
+      "horse": "angel-iii",
       "number": "",
       "colorDesc": "Ruunikko",
       "notes": "Valkoinen huopa.",
@@ -1056,18 +992,7 @@
       ]
     },
     {
-      "horse": "2013-05-11-esteratsastus-laakso-bn",
-      "number": "",
-      "colorDesc": "Ruskeanvalkoinen kirjava",
-      "notes": "Kuvat 09977–09979. Voi olla sama kuin A tai BP.",
-      "images": [
-        ["DSC09977.jpg","k"],
-        ["DSC09978.jpg","k"],
-        ["DSC09979.jpg","k"]
-      ]
-    },
-    {
-      "horse": "2013-05-11-esteratsastus-laakso-bo",
+      "horse": "j-n-jaromic",
       "number": "",
       "colorDesc": "Musta",
       "notes": "Kuvat 09980–09989.",
@@ -1079,19 +1004,6 @@
         ["DSC09985.jpg","l"],
         ["DSC09988.jpg","-"],
         ["DSC09989.jpg","h","v"]
-      ]
-    },
-    {
-      "horse": "2013-05-11-esteratsastus-laakso-bp",
-      "number": "",
-      "colorDesc": "Ruskeanvalkoinen kirjava, vaalea häntä",
-      "notes": "Ratsastajalla punainen solmio. Voi olla sama kuin A tai BN.",
-      "images": [
-        ["DSC09990.jpg","l"],
-        ["DSC09992.jpg","l"],
-        ["DSC09996.jpg","l"],
-        ["DSC09997.jpg","l"],
-        ["DSC09998.jpg","l"]
       ]
     }
   ]
