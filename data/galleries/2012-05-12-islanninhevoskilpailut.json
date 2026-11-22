@@ -8,7 +8,7 @@
   "credit": "Tilli (VRL-00406)",
   "entries": [
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-a",
+      "horse": "amor-fra-skardi",
       "number": "",
       "colorDesc": "Rautias, leveä läsi, jouhet rungon sävyä",
       "notes": "Vaaleanpunainen/lila käsivarsinauha, valkoinen satulahuopa, ratsastajalla tumma kypärä. Sama ratsukko kuvissa 07478–07587.",
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-b",
+      "horse": "feykir-fran-aspas",
       "number": "",
       "colorDesc": "Rautiaanvalkokirjava, päässä leveä läsi, harja kaksivärinen",
       "notes": "Sininen käsivarsinauha, ratsastajalla kultakuvioinen kypärä ja vaalea poninhäntä.",
@@ -53,7 +53,7 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-c",
+      "horse": "djarfur-fra-heimsenda",
       "number": "",
       "colorDesc": "Rautias, tuuhea vaaleahko harja, ei laajoja valkoisia merkkejä",
       "notes": "Keltainen käsivarsinauha, ratsastajalla tummansininen takki.",
@@ -98,12 +98,11 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-e",
+      "horse": "blakkur-fran-elielund",
       "number": "",
       "colorDesc": "Musta, pitkä tuuhea harja ja häntä",
       "notes": "Punainen käsivarsinauha, ratsastajalla ruskea poninhäntä. Toinen lähtöryhmä (kynnetty pelto taustalla).",
       "images": [
-        ["DSC07584.jpg","t"],
         ["DSC07585.jpg","t"],
         ["DSC07589.jpg","t"],
         ["DSC07592.jpg","t"],
@@ -121,7 +120,7 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-f",
+      "horse": "safir-fra-hennum",
       "number": "",
       "colorDesc": "Kellanruskea runko, tummat jouhet ja sääret, pieni tähti/läsi (voi olla myös voikko)",
       "notes": "Keltainen käsivarsinauha, kynnetty pelto taustalla.",
@@ -147,7 +146,7 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-g",
+      "horse": "dasemd-fra-stokkseyri",
       "number": "",
       "colorDesc": "Vaalea rautias, vaaleat jouhet (liinakkomainen), tähti",
       "notes": "Lila käsivarsinauha, ratsastajana vanhempi nainen, kynnetty pelto taustalla.",
@@ -174,11 +173,12 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-h",
+      "horse": "sokkadis-fra-steinnesi",
       "number": "",
       "colorDesc": "Tummanruunikko/lähes musta, valkoiset takasukat",
       "notes": "Vihreä käsivarsinauha, kynnetty pelto taustalla. Eri hevonen kuin D (valkoiset takasukat, eri lähtö).",
       "images": [
+        ["DSC07584.jpg","t"],
         ["DSC07611.jpg","t"],
         ["DSC07612.jpg","t"],
         ["DSC07615.jpg","t"],
@@ -200,7 +200,7 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-i",
+      "horse": "hrannar-fra-ibisholi",
       "number": "",
       "colorDesc": "Vaalea päivänkilo, kermanvaaleat jouhet",
       "notes": "Ratsastajalla pitkät punertavat hiukset, ei näkyvää käsivarsinauhaa.",
@@ -228,7 +228,7 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-j",
+      "horse": "heidur-fra-eilifdskogi",
       "number": "",
       "colorDesc": "Musta, erittäin tuuhea harja",
       "notes": "Ratsastajalla vaalea tukka ja punainen solmio, kankisuitset.",
@@ -256,7 +256,7 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-k",
+      "horse": "sol-fra-gygjarholi",
       "number": "",
       "colorDesc": "Rautias, leveä läsi, vaalea liinaharja ja -häntä",
       "notes": "Ratsastajana vaaleahiuksinen nuori tyttö (kuvassa 07862 ratsastaja näyttää vanhemmalta, sama hevonen läsin perusteella).",
@@ -280,10 +280,10 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-l",
+      "horse": "vinur-fra-alfholum",
       "number": "",
       "colorDesc": "Tummanruunikko, mustat jouhet",
-      "notes": "Ratsastajalla pitkä vaalea tukka auki, musta takki, kankisuitset, kynnetty pelto taustalla. Voi olla sama hevonen kuin P.",
+      "notes": "Ratsastajalla pitkä vaalea tukka auki, musta takki, kankisuitset, kynnetty pelto taustalla.",
       "images": [
         ["DSC07895.jpg","-"],
         ["DSC07896.jpg","-"],
@@ -307,10 +307,10 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-m",
+      "horse": "djakni-fra-feti",
       "number": "",
       "colorDesc": "Tummanruunikko, valkoinen takakavio",
-      "notes": "Ratsastajana silmälasipäinen nainen harmaassa kypärässä, koivikko taustalla. Voi olla sama hevonen kuin Q.",
+      "notes": "Ratsastajana silmälasipäinen nainen harmaassa kypärässä, koivikko taustalla.",
       "images": [
         ["DSC07947.jpg","t"],
         ["DSC07948.jpg","t"],
@@ -340,7 +340,7 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-n",
+      "horse": "frosti-fra-breidabolsstad",
       "number": "",
       "colorDesc": "Lähes valkoinen kimo, vaaleat jouhet",
       "notes": "Ainoa kimo. Ratsastajalla musta kypärä.",
@@ -366,7 +366,7 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-o",
+      "horse": "birta-fra-akranesi",
       "number": "",
       "colorDesc": "Kellanruskea runko, mustat jouhet ja sääret (voi olla myös voikko)",
       "notes": "Ratsastajana tummahiuksinen tyttö, tummansininen takki.",
@@ -397,7 +397,7 @@
       "horse": "2012-05-12-islanninhevoskilpailut-p",
       "number": "",
       "colorDesc": "Tummanruunikko, mustat jouhet",
-      "notes": "Ratsastajalla pitkä vaalea tukka, tummansininen takki, kankisuitset. Voi olla sama hevonen kuin L.",
+      "notes": "Käyttäjän tunnistus: Skarði frá Kvistum tai Lordi frá Hvolsvelli (ei varmaa). Ratsastajalla pitkä vaalea tukka, tummansininen takki, kankisuitset.",
       "images": [
         ["DSC08097.jpg","t"],
         ["DSC08099.jpg","t"],
@@ -439,7 +439,7 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-r",
+      "horse": "gandur-fra-vikberga",
       "number": "",
       "colorDesc": "Ruunikko, mustat jouhet, pieni tähti",
       "notes": "Ratsastajana vanhempi mies, punainen solmio, tummansininen takki.",
@@ -466,7 +466,7 @@
       ]
     },
     {
-      "horse": "2012-05-12-islanninhevoskilpailut-s",
+      "horse": "soldan-fra-kuuma",
       "number": "",
       "colorDesc": "Ruunikko, mustat jouhet, pieni tähti, valkoiset takakaviot",
       "notes": "Ratsastajalla kirkkaansininen seuratakki ja mustat housut.",

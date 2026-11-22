@@ -275,94 +275,10 @@
     "color": "Tummanruunikko",
     "unnamed": true
   },
-  "2012-05-12-islanninhevoskilpailut-a": {
-    "name": "Hevonen 1",
-    "breed": "Islanninhevonen",
-    "color": "Rautias",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-b": {
-    "name": "Hevonen 2",
-    "breed": "Islanninhevonen",
-    "color": "Rautiaankirjava",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-c": {
-    "name": "Hevonen 3",
-    "breed": "Islanninhevonen",
-    "color": "Rautias",
-    "unnamed": true
-  },
   "2012-05-12-islanninhevoskilpailut-d": {
     "name": "Hevonen 4",
     "breed": "Islanninhevonen",
     "color": "Tummanruunikko",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-e": {
-    "name": "Hevonen 5",
-    "breed": "Islanninhevonen",
-    "color": "Musta",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-f": {
-    "name": "Hevonen 6",
-    "breed": "Islanninhevonen",
-    "color": "Ruunihallakko",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-g": {
-    "name": "Hevonen 7",
-    "breed": "Islanninhevonen",
-    "color": "Rautias",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-h": {
-    "name": "Hevonen 8",
-    "breed": "Islanninhevonen",
-    "color": "Tummanruunikko",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-i": {
-    "name": "Hevonen 9",
-    "breed": "Islanninhevonen",
-    "color": "Päivänkilo",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-j": {
-    "name": "Hevonen 10",
-    "breed": "Islanninhevonen",
-    "color": "Musta",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-k": {
-    "name": "Hevonen 11",
-    "breed": "Islanninhevonen",
-    "color": "Liinakko",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-l": {
-    "name": "Hevonen 12",
-    "breed": "Islanninhevonen",
-    "color": "Tummanruunikko",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-m": {
-    "name": "Hevonen 13",
-    "breed": "Islanninhevonen",
-    "color": "Tummanruunikko",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-n": {
-    "name": "Hevonen 14",
-    "breed": "Islanninhevonen",
-    "color": "Kimo",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-o": {
-    "name": "Hevonen 15",
-    "breed": "Islanninhevonen",
-    "color": "Ruunihallakko",
     "unnamed": true
   },
   "2012-05-12-islanninhevoskilpailut-p": {
@@ -375,18 +291,6 @@
     "name": "Hevonen 17",
     "breed": "Islanninhevonen",
     "color": "Tummanruunikko",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-r": {
-    "name": "Hevonen 18",
-    "breed": "Islanninhevonen",
-    "color": "Ruunikko",
-    "unnamed": true
-  },
-  "2012-05-12-islanninhevoskilpailut-s": {
-    "name": "Hevonen 19",
-    "breed": "Islanninhevonen",
-    "color": "Ruunikko",
     "unnamed": true
   },
   "2013-05-11-esteratsastus-laakso-m": {
@@ -460,6 +364,19 @@
     "breedUncertain": true,
     "color": "Ruunikko"
   },
+  "amor-fra-skardi": {
+    "name": "Amor frá Skarði",
+    "breed": "Islanninhevonen",
+    "color": "Punarautias",
+    "gender": "Ruuna",
+    "born": 1998,
+    "heppa": {
+      "id": "6676901285586601478",
+      "reg": "P98-1497",
+      "sire": "Ögri frá Háholti*",
+      "dam": "Stök Fra Hvammi*"
+    }
+  },
   "angel-iii": {
     "name": "Angel III",
     "breed": "Poni",
@@ -507,6 +424,11 @@
       "dam": "Tiffany*"
     }
   },
+  "birta-fra-akranesi": {
+    "name": "Birta frá Akranesi",
+    "breed": "Islanninhevonen",
+    "color": "Ruunihallakko"
+  },
   "bjartur-fra-mosfellsbae": {
     "name": "Bjartur frá Mosfellsbæ",
     "breed": "Islanninhevonen",
@@ -528,6 +450,19 @@
       "reg": "P94-1413",
       "sire": "Kopur Fra Kolkuosi*",
       "dam": "Tuntematon Tamma"
+    }
+  },
+  "blakkur-fran-elielund": {
+    "name": "Blakkur från Elielund",
+    "breed": "Islanninhevonen",
+    "color": "Musta",
+    "gender": "Ori",
+    "born": 2003,
+    "heppa": {
+      "id": "614860645821691320",
+      "reg": "P03-1436",
+      "sire": "Týr vom Rappenhof*",
+      "dam": "Katina från Västerväte*"
     }
   },
   "blue-marquez": {
@@ -659,6 +594,45 @@
       "dam": "Tokaloma"
     }
   },
+  "dasemd-fra-stokkseyri": {
+    "name": "Dásemd frá Stokkseyri",
+    "breed": "Islanninhevonen",
+    "color": "Punahallakko",
+    "gender": "Tamma",
+    "born": 2001,
+    "heppa": {
+      "id": "203363927358930371",
+      "reg": "P01-1366",
+      "sire": "Seifur Fra Toftum*",
+      "dam": "Fluga Fra Stokkseyri*"
+    }
+  },
+  "djakni-fra-feti": {
+    "name": "Djakni frá Feti",
+    "breed": "Islanninhevonen",
+    "color": "Kulomusta",
+    "gender": "Ruuna",
+    "born": 1998,
+    "heppa": {
+      "id": "883883144638291514",
+      "reg": "P98-1574",
+      "sire": "Hilmir frá Sauðárkróki*",
+      "dam": "Spa fra Akureyri*"
+    }
+  },
+  "djarfur-fra-heimsenda": {
+    "name": "Djarfur frá Heimsenda",
+    "breed": "Islanninhevonen",
+    "color": "Punarautias",
+    "gender": "Ruuna",
+    "born": 2006,
+    "heppa": {
+      "id": "4944204764842034882",
+      "reg": "P06-1470",
+      "sire": "Fengur fra Suluholti 35 ISL",
+      "dam": "Þrá frá Austurkoti 175 ISL"
+    }
+  },
   "dollar-ii": {
     "name": "Dollar II",
     "breed": "Poni",
@@ -725,6 +699,19 @@
       "dam": "Elbereth 501 NF"
     }
   },
+  "feykir-fran-aspas": {
+    "name": "Feykir från Aspås",
+    "breed": "Islanninhevonen",
+    "color": "Punaruunikonkirjava",
+    "gender": "Ruuna",
+    "born": 2003,
+    "heppa": {
+      "id": "3259700339214674900",
+      "reg": "752031003102646",
+      "sire": "Randver frá Nýjabæ*",
+      "dam": "Emma fra Hlemmiskeidi 1A"
+    }
+  },
   "fjolnir-fra-tungu": {
     "name": "Fjölnir frá Tungu",
     "breed": "Islanninhevonen",
@@ -764,6 +751,19 @@
       "dam": "Fóstra frá Dísarstöðum*"
     }
   },
+  "frosti-fra-breidabolsstad": {
+    "name": "Frosti frá Breiðabólsstað",
+    "breed": "Islanninhevonen",
+    "color": "Kimo",
+    "gender": "Ruuna",
+    "born": 1999,
+    "heppa": {
+      "id": "7139063834970182176",
+      "reg": "352002999185064",
+      "sire": "Frosti fra Hamrafossi*",
+      "dam": "Jörp fra Thykkvabae II*"
+    }
+  },
   "furys-gun-smoke": {
     "name": "Furys Gun Smoke",
     "breed": "American Quarter Horse",
@@ -788,6 +788,19 @@
       "reg": "P01-1439",
       "sire": "Víkingur frá Voðmúlastöðum*",
       "dam": "Kría frá Lækjamóti*"
+    }
+  },
+  "gandur-fra-vikberga": {
+    "name": "Gandur frá Vikberga",
+    "breed": "Islanninhevonen",
+    "color": "Punaruunikko",
+    "gender": "Ori",
+    "born": 2005,
+    "heppa": {
+      "id": "2020780077184690336",
+      "reg": "P05-1264",
+      "sire": "Hrynjandi fra Fageräng 24 ISL",
+      "dam": "Gloa fra Hrisbru"
     }
   },
   "glenna-fra-dynum": {
@@ -880,6 +893,19 @@
       "dam": "Silanka van de Meijershoeve"
     }
   },
+  "heidur-fra-eilifdskogi": {
+    "name": "Heidur frà Eilifdskogi",
+    "breed": "Islanninhevonen",
+    "color": "Kulomusta",
+    "gender": "Ori",
+    "born": 2005,
+    "heppa": {
+      "id": "688340306423792697",
+      "reg": "P05-1258",
+      "sire": "Hrynjandi fra Fageräng 24 ISL",
+      "dam": "Vindhetta frá Feti 234 ISL"
+    }
+  },
   "henna-vh-franciscushof": {
     "name": "Henna VH Franciscushof",
     "breed": "Belgialainen Ratsuponi",
@@ -970,6 +996,19 @@
       "reg": "528017000300213",
       "sire": "Coelenhage's Let's Be The Best*",
       "dam": "Wilgenhaar's Danseuse"
+    }
+  },
+  "hrannar-fra-ibisholi": {
+    "name": "Hrannar frá Íbishóli",
+    "breed": "Islanninhevonen",
+    "color": "Voikko",
+    "gender": "Ruuna",
+    "born": 2000,
+    "heppa": {
+      "id": "3368606624055069131",
+      "reg": "P00-1529",
+      "sire": "Logi frá Skarði*",
+      "dam": "Thoka fra Saudarkroki*"
     }
   },
   "huru-simeon": {
@@ -1706,6 +1745,19 @@
     "breedUncertain": true,
     "color": "Tummanruunikko"
   },
+  "safir-fra-hennum": {
+    "name": "Safír fra Hennum",
+    "breed": "Islanninhevonen",
+    "color": "Ruunihallakko",
+    "gender": "Ruuna",
+    "born": 2005,
+    "heppa": {
+      "id": "4771489924995099083",
+      "reg": "P05-1464",
+      "sire": "Thor 25 ISL",
+      "dam": "Ögn Fra Brjanslaek 1"
+    }
+  },
   "santa-chanel": {
     "name": "Santa Chanel",
     "breed": "Amer.Ransk.",
@@ -1811,6 +1863,45 @@
       "reg": "246001HU0951020",
       "sire": "Tuntematon Ori",
       "dam": "Tuntematon Tamma"
+    }
+  },
+  "sokkadis-fra-steinnesi": {
+    "name": "Sokkadís frá Steinnesi",
+    "breed": "Islanninhevonen",
+    "color": "Kulomusta",
+    "gender": "Tamma",
+    "born": 2002,
+    "heppa": {
+      "id": "834542499655467580",
+      "reg": "P02-1391",
+      "sire": "Gammur frá Steinnesi*",
+      "dam": "Ösp fra Steinnesi*"
+    }
+  },
+  "sol-fra-gygjarholi": {
+    "name": "Sól frá Gýgjarhóli",
+    "breed": "Islanninhevonen",
+    "color": "Tummanrautias",
+    "gender": "Tamma",
+    "born": 2001,
+    "heppa": {
+      "id": "5253208914169147823",
+      "reg": "P01-1456",
+      "sire": "Roði frá Múla*",
+      "dam": "Gata fra Gygjarholi*"
+    }
+  },
+  "soldan-fra-kuuma": {
+    "name": "Sóldan frá Kuuma",
+    "breed": "Islanninhevonen",
+    "color": "Punaruunikko",
+    "gender": "Ori",
+    "born": 2006,
+    "heppa": {
+      "id": "4610033889514077330",
+      "reg": "P06-1568",
+      "sire": "Byskup frá Hólum ICE 27 ISL",
+      "dam": "Olga fra Selfossi ICE 134 ISL"
     }
   },
   "solon-fra-kuuma": {
@@ -2071,6 +2162,19 @@
       "reg": "2315-00",
       "sire": "Viltterin Vile",
       "dam": "Jemine"
+    }
+  },
+  "vinur-fra-alfholum": {
+    "name": "Vinur frá Alfhólum",
+    "breed": "Islanninhevonen",
+    "color": "Mustanruunikko",
+    "gender": "Ruuna",
+    "born": 2001,
+    "heppa": {
+      "id": "8346477937436091594",
+      "reg": "P01-1430",
+      "sire": "Pegasus frá Skyggni*",
+      "dam": "Vinda Fra Alfholum*"
     }
   },
   "viuhkale": {
