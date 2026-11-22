@@ -389,76 +389,6 @@
     "color": "Ruunikko",
     "unnamed": true
   },
-  "2012-05-26-kouluratsastus-laakso-a": {
-    "name": "Hevonen 1",
-    "breed": "Puoliverinen",
-    "breedUncertain": true,
-    "color": "Tummanruunikko",
-    "unnamed": true
-  },
-  "2012-05-26-kouluratsastus-laakso-b": {
-    "name": "Hevonen 2",
-    "breed": "Puoliverinen",
-    "breedUncertain": true,
-    "color": "Rautias",
-    "unnamed": true
-  },
-  "2012-05-26-kouluratsastus-laakso-c": {
-    "name": "Hevonen 3",
-    "breed": "Puoliverinen",
-    "breedUncertain": true,
-    "color": "Ruunikko",
-    "unnamed": true
-  },
-  "2012-05-26-kouluratsastus-laakso-d": {
-    "name": "Hevonen 4",
-    "breed": "Puoliverinen",
-    "breedUncertain": true,
-    "color": "Ruunikko",
-    "unnamed": true
-  },
-  "2012-05-26-kouluratsastus-laakso-e": {
-    "name": "Hevonen 5",
-    "breed": "Puoliverinen",
-    "breedUncertain": true,
-    "color": "Ruunikko",
-    "unnamed": true
-  },
-  "2012-05-26-kouluratsastus-laakso-f": {
-    "name": "Hevonen 6",
-    "breed": "Puoliverinen",
-    "breedUncertain": true,
-    "color": "Tummanruunikko",
-    "unnamed": true
-  },
-  "2012-05-26-kouluratsastus-laakso-g": {
-    "name": "Hevonen 7",
-    "breed": "Puoliverinen",
-    "breedUncertain": true,
-    "color": "Kimo",
-    "unnamed": true
-  },
-  "2012-05-26-kouluratsastus-laakso-h": {
-    "name": "Hevonen 8",
-    "breed": "Puoliverinen",
-    "breedUncertain": true,
-    "color": "Tummanruunikko",
-    "unnamed": true
-  },
-  "2012-05-26-kouluratsastus-laakso-i": {
-    "name": "Hevonen 9",
-    "breed": "Puoliverinen",
-    "breedUncertain": true,
-    "color": "Ruunikko",
-    "unnamed": true
-  },
-  "2012-05-26-kouluratsastus-laakso-j": {
-    "name": "Hevonen 10",
-    "breed": "Puoliverinen",
-    "breedUncertain": true,
-    "color": "Ruunikko",
-    "unnamed": true
-  },
   "2013-05-11-esteratsastus-laakso-a": {
     "name": "Hevonen 1",
     "breed": "Poni",
@@ -1065,6 +995,19 @@
       "dam": "Chocolate Nu Bar Usa"
     }
   },
+  "colibris": {
+    "name": "Colibris",
+    "breed": "Oldenburgilainen lämminverinen ratsuhevonen",
+    "color": "Tummanruunikko",
+    "gender": "Ruuna",
+    "born": 2001,
+    "heppa": {
+      "id": "1741589170310758999",
+      "reg": "R01-1395",
+      "sire": "Concetto",
+      "dam": "Winja"
+    }
+  },
   "corleone": {
     "name": "Corleone",
     "breed": "Suomenhevonen",
@@ -1104,6 +1047,19 @@
       "dam": "Eneida"
     }
   },
+  "eliko": {
+    "name": "Eliko",
+    "breed": "Latvialainen lämminverinen ratsuhevonen",
+    "color": "Ruunikonkimo",
+    "gender": "Ruuna",
+    "born": 2001,
+    "heppa": {
+      "id": "5894102178506438610",
+      "reg": "428032016250005",
+      "sire": "Zeb-Element",
+      "dam": "Liepa"
+    }
+  },
   "ennustus": {
     "name": "Ennustus",
     "breed": "Suomenhevonen",
@@ -1128,6 +1084,19 @@
       "reg": "P95-1351",
       "sire": "Baldur frá Bakka*",
       "dam": "Mylla Fra Storu-Borg*"
+    }
+  },
+  "four-elise": {
+    "name": "Four Elise",
+    "breed": "Ruotsalainen lämminverinen ratsuhevonen",
+    "color": "Punarautias",
+    "gender": "Tamma",
+    "born": 2000,
+    "heppa": {
+      "id": "2012737155746390191",
+      "reg": "R00-1427",
+      "sire": "Tip-Top",
+      "dam": "Tema"
     }
   },
   "freisting-fra-minni-borg": {
@@ -1193,6 +1162,19 @@
       "reg": "P97-1454",
       "sire": "Páfi frá Kirkjubæ*",
       "dam": "Kolfreyja Fra Breidavadi*"
+    }
+  },
+  "gudermess": {
+    "name": "Gudermess",
+    "breed": "Latvialainen lämminverinen ratsuhevonen",
+    "color": "Punaruunikko",
+    "gender": "Ruuna",
+    "born": 1996,
+    "heppa": {
+      "id": "7265857753102346176",
+      "reg": "R96-1199",
+      "sire": "Guido",
+      "dam": "Melodija"
     }
   },
   "haarem": {
@@ -1355,6 +1337,19 @@
       "reg": "R04-1285",
       "sire": "Ramanov 106",
       "dam": "Lamicha 1370"
+    }
+  },
+  "limbani": {
+    "name": "Limbani",
+    "breed": "Trakehner",
+    "color": "Tummanruunikko",
+    "gender": "Ruuna",
+    "born": 1998,
+    "heppa": {
+      "id": "9190883611043033803",
+      "reg": "R98-1560",
+      "sire": "Polarpunkt",
+      "dam": "Lovely"
     }
   },
   "lisa-fra-eystri-hol": {
@@ -1672,6 +1667,19 @@
       "dam": "Germania"
     }
   },
+  "rock-rum": {
+    "name": "Rock Rum",
+    "breed": "Westfalenilainen lämminverinen ratsuhevonen",
+    "color": "Tummanruunikko",
+    "gender": "Ruuna",
+    "born": 2000,
+    "heppa": {
+      "id": "6715747715317139484",
+      "reg": "276441411496900",
+      "sire": "Rockwell",
+      "dam": "Ria Nova"
+    }
+  },
   "rodull-fra-holtsmula": {
     "name": "Röðull frá Holtsmúla",
     "breed": "Islanninhevonen",
@@ -1746,6 +1754,19 @@
       "reg": "P04-1178",
       "sire": "Viljar frá Skarði ICE 23 ISL",
       "dam": "Ófeig frá frá Eystra-Fróðholti 169 ISL"
+    }
+  },
+  "solos-lacan": {
+    "name": "Solos Lacan",
+    "breed": "Tanskalainen lämminverinen ratsuhevonen",
+    "color": "Punaruunikko",
+    "gender": "Ruuna",
+    "born": 1996,
+    "heppa": {
+      "id": "1278679899229048135",
+      "reg": "208333199602964",
+      "sire": "Castro",
+      "dam": "Lacina"
     }
   },
   "spaka-fra-bakkakoti": {
@@ -1865,6 +1886,19 @@
       "dam": "Suihkale"
     }
   },
+  "walentina-ii": {
+    "name": "Walentina II",
+    "breed": "Hannoverilainen lämminverinen ratsuhevonen",
+    "color": "Punaruunikko",
+    "gender": "Tamma",
+    "born": 2002,
+    "heppa": {
+      "id": "1175262250953299485",
+      "reg": "R02-1338",
+      "sire": "Worldly",
+      "dam": "Dunja"
+    }
+  },
   "wallonie": {
     "name": "Wallonie",
     "breed": "Oldenburgilainen lämminverinen ratsuhevonen",
@@ -1876,6 +1910,19 @@
       "reg": "276433331595304",
       "sire": "Wind Dancer",
       "dam": "Sanka"
+    }
+  },
+  "whoopy-ii": {
+    "name": "Whoopy II",
+    "breed": "Hannoverilainen lämminverinen ratsuhevonen",
+    "color": "Tummanruunikko",
+    "gender": "Ruuna",
+    "born": 1996,
+    "heppa": {
+      "id": "998904550124426845",
+      "reg": "R96-1560",
+      "sire": "Weltmeyer",
+      "dam": "Goldika"
     }
   },
   "wiesenblick": {
@@ -1902,6 +1949,19 @@
       "reg": "P00-1510 ",
       "sire": "Hrafn fra Gardabae*",
       "dam": "Bylgja fra Sturlureykjum 2*"
+    }
+  },
+  "zello": {
+    "name": "Zello",
+    "breed": "Ruotsalainen lämminverinen ratsuhevonen",
+    "color": "Tummanruunikko",
+    "gender": "Ruuna",
+    "born": 1994,
+    "heppa": {
+      "id": "4687626337106303693",
+      "reg": "R94-1486",
+      "sire": "Gauguin De Lully",
+      "dam": "Zenita"
     }
   },
   "zz-top": {
