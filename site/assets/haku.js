@@ -1,10 +1,10 @@
 import {
   loadCatalog, GAITS, GAIT_ORDER, esc, fold, formatDate, thumbButton, createLightbox,
-  renderLicense, galleryHref, heppaUrl, breedLabel, showError,
+  renderLicense, galleryHref, heppaUrl, breedLabel, showError, speciesWords, countAnimals,
 } from './common.js';
 
 const PAGE = 60;
-const COLOR_GROUPS = ['Rautiaat', 'Ruunikot', 'Mustat', 'Kimot', 'Voikot, hallakot, hiirakot ja liinakot', 'Kirjavat', 'Muut värit'];
+const COLOR_GROUPS = ['Rautiaat', 'Ruunikot', 'Mustat', 'Kimot', 'Voikot, hallakot, hiirakot ja liinakot', 'Kirjavat', 'Muut värit', 'Koirat'];
 
 const form = document.getElementById('filters');
 const nameInput = document.getElementById('f-nimi');
@@ -49,7 +49,7 @@ try {
 function readUrl() {
   const p = new URLSearchParams(location.search);
   state = {};
-  for (const k of [...Object.keys(FACETS), 'nimi', 'hevonen']) if (p.get(k)) state[k] = p.get(k);
+  for (const k of [...Object.keys(FACETS), 'nimi', 'hevonen', 'kuvat']) if (p.get(k)) state[k] = p.get(k);
   nameInput.value = state.nimi || '';
 }
 
@@ -98,8 +98,13 @@ function entryPasses(e, skip) {
   return true;
 }
 
+// Oletuksena vain parhaat kuvat (gallerioissa, joihin parhaat on valittu); ?kuvat=kaikki näyttää kaikki.
+const allPhotos = () => state.kuvat === 'kaikki';
+const imageOk = k => allPhotos() || c.isBest(k);
+
 function imageCount(e, skip) {
-  return state.askellaji && skip !== 'askellaji' ? (e.gaitCounts[state.askellaji] || 0) : e.count;
+  const gc = allPhotos() ? e.gaitCounts : e.bestGaitCounts;
+  return state.askellaji && skip !== 'askellaji' ? (gc[state.askellaji] || 0) : (allPhotos() ? e.count : e.bestCount);
 }
 
 function facetCounts(key) {
@@ -108,7 +113,7 @@ function facetCounts(key) {
   for (const e of c.entries) {
     if (!entryPasses(e, key)) continue;
     if (key === 'askellaji') {
-      for (const [g, n] of Object.entries(e.gaitCounts)) add(g, n);
+      for (const [g, n] of Object.entries(allPhotos() ? e.gaitCounts : e.bestGaitCounts)) add(g, n);
       continue;
     }
     const n = imageCount(e, key);
@@ -155,6 +160,7 @@ function fillSelect(key) {
 
 function update() {
   for (const k of Object.keys(FACETS)) fillSelect(k);
+  form.elements.kuvat.value = state.kuvat || '';
   writeUrl();
   renderHorse();
 
@@ -165,13 +171,14 @@ function update() {
     let any = false;
     for (let k = e.start; k < e.start + e.count; k++) {
       if (state.askellaji && c.gaits[k] !== state.askellaji) continue;
+      if (!imageOk(k)) continue;
       results.push(k);
       any = true;
     }
-    if (any) horses.add(e.horse.id);
+    if (any) horses.add(e.horse);
   }
   info.textContent = results.length
-    ? `${results.length.toLocaleString('fi')} kuvaa · ${horses.size} hevosta`
+    ? `${results.length.toLocaleString('fi')} kuvaa · ${countAnimals(horses)}`
     : 'Ei kuvia valituilla suodattimilla.';
   grid.innerHTML = '';
   shown = 0;
@@ -202,7 +209,7 @@ function renderHorse() {
 
   const chip = document.createElement('span');
   chip.className = 'chip';
-  chip.innerHTML = `Hevonen: ${esc(h.name)} <button type="button" aria-label="Poista hevosvalinta">&times;</button>`;
+  chip.innerHTML = `${speciesWords(h.species).one}: ${esc(h.name)} <button type="button" aria-label="Poista valinta">&times;</button>`;
   chip.querySelector('button').addEventListener('click', () => { delete state.hevonen; update(); });
   chips.appendChild(chip);
 

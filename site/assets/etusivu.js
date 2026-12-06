@@ -1,4 +1,4 @@
-import { loadCatalog, thumbUrl, galleryHref, formatDate, esc, renderLicense, showError } from './common.js';
+import { loadCatalog, thumbUrl, galleryHref, formatDate, esc, renderLicense, showError, speciesWords, countAnimals } from './common.js';
 
 const root = document.getElementById('years');
 
@@ -6,8 +6,8 @@ try {
   const c = await loadCatalog();
   const photos = c.files.length;
   document.getElementById('summary').textContent =
-    `${c.galleries.length} galleriaa · ${c.horses.length} hevosta · ${photos.toLocaleString('fi')} kuvaa. ` +
-    'Jokaisessa galleriassa sama hevonen on omalla rivillään.';
+    `${c.galleries.length} galleriaa · ${countAnimals(c.horses)} · ${photos.toLocaleString('fi')} kuvaa. ` +
+    'Jokaisessa galleriassa sama eläin on omalla rivillään.';
 
   // Pikalinkit lajeittain
   const quick = document.getElementById('quick');
@@ -30,7 +30,7 @@ try {
         <div class="body">
           <h3>${esc(g.title)}</h3>
           <p>${esc(formatDate(g.date))} · ${esc(g.discipline)}</p>
-          <p>${g.horses} hevosta · ${g.photos.toLocaleString('fi')} kuvaa</p>
+          <p>${g.horses} ${speciesWords(g.species).many} · ${g.photos.toLocaleString('fi')} kuvaa</p>
         </div>`;
       grid.appendChild(a);
     }

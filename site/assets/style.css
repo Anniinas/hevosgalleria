@@ -119,6 +119,7 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 16px 48px; }
 .badge.g-l { background: var(--laukka); }
 .badge.g-h { background: var(--hyppy); }
 .badge.g-p { background: var(--passi); }
+.badge.g-s { background: #6b5b95; }
 
 .strip { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x proximity; }
 .thumb {

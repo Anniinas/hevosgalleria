@@ -3,10 +3,10 @@
 //   node scripts/add-gallery.mjs --id 2015-06-14-esteratsastus-ypaja \
 //     --dir "2015/2015-06-14 Esteratsastus, Ypäjä" --title "Esteratsastus, Ypäjä" \
 //     --discipline Esteratsastus --place Ypäjä --cover DSC01234.jpg \
-//     --assignments assignments.tsv --horses horses.json [--force]
+//     --assignments assignments.tsv --horses horses.json [--species koira] [--force]
 //
 // assignments.tsv: tiedosto<TAB>hevosavain<TAB>askellaji  (#-rivit ohitetaan)
-// horses.json:     { "credit": "…" (valinnainen),
+// horses.json:     { "credit": "…" (valinnainen), "species": "koira" (valinnainen, oletus hevonen),
 //                    "horses": { "A": { "name": "…" (jos tiedossa), "color": "…", "colorDesc": "…",
 //                                       "breed": "…", "notes": "…", "number": "…", "gender": "…", "born": 2004 } } }
 //
@@ -15,7 +15,7 @@
 // Nimetty hevonen, joka on jo horses.json:ssa (esim. toisesta kilpailusta), yhdistetään siihen.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, GALLERY_DIR, GAIT_CODES, localSources, slugify, loadHorses, saveHorses, saveGallery, readJson } from './lib.mjs';
+import { ROOT, GALLERY_DIR, GAIT_CODES, SPECIES, localSources, slugify, loadHorses, saveHorses, saveGallery, readJson } from './lib.mjs';
 
 const args = process.argv.slice(2);
 const opt = name => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : undefined; };
@@ -44,6 +44,8 @@ if (!fs.existsSync(absDir)) { console.error(`Kansiota ei ole: ${absDir}`); proce
 
 const meta = readJson(opt('horses'));
 const hmeta = meta.horses || {};
+const species = opt('species') || meta.species || 'hevonen';
+if (!SPECIES[species]) { console.error(`Tuntematon laji "${species}" (sallitut: ${Object.keys(SPECIES).join(', ')})`); process.exit(1); }
 const errors = [];
 
 // Ryhmittely
@@ -82,7 +84,7 @@ const sortFiles = (a, b) => a[0].localeCompare(b[0], 'en', { numeric: true });
 const keys = [...byKey.keys()].map(k => [k, byKey.get(k).sort(sortFiles)])
   .sort((a, b) => sortFiles(a[1][0], b[1][0]));
 
-const UNNAMED = /^(Hevonen \d+|Tunnistamaton\b.*)?$/;
+const UNNAMED = /^(Hevonen \d+|Koira \d+|Tunnistamaton\b.*)?$/;
 const UNCERTAIN = /^(.*?)\s*\((todennäköinen|rotu epävarma|rotu tuntematon|epävarma)\)$/;
 const horses = loadHorses();
 const entries = [];
@@ -99,7 +101,8 @@ for (const [key, images] of keys) {
   } else {
     const bm = h.breed.match(UNCERTAIN);
     horses[hid] = {
-      name: named ? h.name : `Hevonen ${n}`,
+      name: named ? h.name : `${SPECIES[species]} ${n}`,
+      ...(species !== 'hevonen' ? { species } : {}),
       breed: bm ? bm[1] : h.breed,
       ...(bm ? { breedUncertain: true } : {}),
       color: h.color,
@@ -122,9 +125,10 @@ saveGallery({
   title: opt('title'),
   date: id.slice(0, 10),
   discipline: opt('discipline'),
+  ...(species !== 'hevonen' ? { species } : {}),
   place: opt('place') || '',
   cover: cover || entries[0].images[0][0],
-  credit: meta.credit || 'Tilli (VRL-00406)',
+  credit: meta.credit || 'Anniina Sipria',
   entries,
 });
 saveHorses(horses);
@@ -136,7 +140,7 @@ ls.galleries[id] = dir;
 fs.writeFileSync(lsFile, JSON.stringify(ls, null, 2) + '\n');
 
 const total = entries.reduce((s, e) => s + e.images.length, 0);
-console.log(`\n${id}: ${entries.length} hevosta, ${total} kuvaa → data/galleries/${id}.json`);
+console.log(`\n${id}: ${entries.length} ${species === 'koira' ? 'koiraa' : 'hevosta'}, ${total} kuvaa → data/galleries/${id}.json`);
 console.log(`Seuraavaksi:
   npm run heppa                        (näyttää Heppa-löydökset)
   npm run heppa -- --apply             (tallentaa varmat osumat)

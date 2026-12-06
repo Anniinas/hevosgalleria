@@ -1,7 +1,20 @@
 // Yhteiset toiminnot: hakemiston lataus, kuvaosoitteet, lightbox ja lisenssi.
 import { IMAGE_BASE } from '../config.js';
 
-export const GAITS = { t: 'Tölt', r: 'Ravi', k: 'Käynti', l: 'Laukka', h: 'Hyppy', p: 'Passi', '-': 'Lähikuva' };
+export const GAITS = { t: 'Tölt', r: 'Ravi', k: 'Käynti', l: 'Laukka', h: 'Hyppy', p: 'Passi', s: 'Seisoo', '-': 'Lähikuva' };
+
+// Eläinlaji: galleriassa ja yksilöllä kenttä species (puuttuu = hevonen)
+const SPECIES_WORDS = {
+  hevonen: { one: 'Hevonen', many: 'hevosta', of: 'hevosesta' },
+  koira: { one: 'Koira', many: 'koiraa', of: 'koirasta' },
+};
+export const speciesWords = sp => SPECIES_WORDS[sp] || SPECIES_WORDS.hevonen;
+// "12 hevosta ja 51 koiraa" yksilölistasta
+export function countAnimals(list) {
+  const n = {};
+  for (const x of list) n[x.species || 'hevonen'] = (n[x.species || 'hevonen'] || 0) + 1;
+  return Object.keys(SPECIES_WORDS).filter(k => n[k]).map(k => `${n[k]} ${SPECIES_WORDS[k].many}`).join(' ja ') || '0 hevosta';
+}
 export const GAIT_ORDER = Object.keys(GAITS);
 export const LICENSE_NAME = 'CC BY-NC 4.0';
 export const LICENSE_URL = 'https://creativecommons.org/licenses/by-nc/4.0/deed.fi';
@@ -35,6 +48,8 @@ export async function loadCatalog() {
   c.galleries.forEach((g, i) => { g.index = i; g.year = g.date.slice(0, 4); g.entries = []; });
   c.horses.forEach((h, i) => { h.index = i; h.entries = []; });
   c.imageEntry = new Uint32Array(c.files.length);
+  // Parhaat kuvat (oletusnäkymä). Hakemisto ilman best-merkkijonoa: kaikki kuvat ovat parhaita.
+  c.isBest = k => !c.best || c.best[k] === '1';
   c.entries.forEach((e, i) => {
     e.index = i;
     e.gallery = c.galleries[e.g];
@@ -42,9 +57,15 @@ export async function loadCatalog() {
     e.gallery.entries.push(e);
     e.horse.entries.push(e);
     e.gaitCounts = {};
+    e.bestGaitCounts = {};
+    e.bestCount = 0;
     for (let k = e.start; k < e.start + e.count; k++) {
       c.imageEntry[k] = i;
       e.gaitCounts[c.gaits[k]] = (e.gaitCounts[c.gaits[k]] || 0) + 1;
+      if (c.isBest(k)) {
+        e.bestCount++;
+        e.bestGaitCounts[c.gaits[k]] = (e.bestGaitCounts[c.gaits[k]] || 0) + 1;
+      }
     }
   });
   c.image = k => {

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
-  <title>Galleria – Hevosgalleriat</title>
+  <title>Galleria – Anniina Sipria - Valokuvat</title>
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <header class="topbar"><nav>
-    <a class="brand" href="./">Hevosgalleriat</a>
+    <a class="brand" href="./">Anniina Sipria - Valokuvat</a>
     <a href="haku.html">Haku</a>
   </nav></header>
 
@@ -20,8 +20,14 @@
       <label>Väri
         <select id="filter-color"><option value="">Kaikki</option></select>
       </label>
-      <label>Askellaji
+      <label><span id="filter-gait-label">Askellaji</span>
         <select id="filter-gait"><option value="">Kaikki</option></select>
+      </label>
+      <label id="filter-best-label" hidden>Kuvat
+        <select id="filter-best">
+          <option value="">Parhaat</option>
+          <option value="kaikki">Kaikki kuvat</option>
+        </select>
       </label>
     </div>
   </header>

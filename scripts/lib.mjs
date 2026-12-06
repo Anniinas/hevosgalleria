@@ -8,7 +8,11 @@ export const DATA = path.join(ROOT, 'data');
 export const GALLERY_DIR = path.join(DATA, 'galleries');
 export const HORSES_FILE = path.join(DATA, 'horses.json');
 
-export const GAIT_CODES = ['t', 'r', 'k', 'l', 'h', 'p', '-'];
+// s = seisoo (koiranäyttelyt)
+export const GAIT_CODES = ['t', 'r', 'k', 'l', 'h', 'p', 's', '-'];
+
+// Eläinlaji: oletus hevonen. Gallerian ja yksilön kenttä "species".
+export const SPECIES = { hevonen: 'Hevonen', koira: 'Koira' };
 
 export function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8'));

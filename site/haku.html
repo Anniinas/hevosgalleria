@@ -4,20 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
-  <title>Haku – Hevosgalleriat</title>
-  <meta name="description" content="Hae hevoskuvia rodun, värin, askellajin ja lajin mukaan.">
+  <title>Haku – Anniina Sipria - Valokuvat</title>
+  <meta name="description" content="Hae kuvia rodun, värin, askellajin ja lajin mukaan.">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <header class="topbar"><nav>
-    <a class="brand" href="./">Hevosgalleriat</a>
+    <a class="brand" href="./">Anniina Sipria - Valokuvat</a>
     <a href="haku.html" aria-current="page">Haku</a>
   </nav></header>
 
   <header class="site-header">
     <h1>Hae kuvia</h1>
     <form class="filters" id="filters" role="search">
-      <label>Hevosen nimi
+      <label>Nimi
         <input type="search" id="f-nimi" name="nimi" placeholder="esim. Sunstar" autocomplete="off">
       </label>
       <label>Laji <select name="laji"></select></label>
@@ -27,6 +27,7 @@
       <label>Väri <select name="vari"></select></label>
       <label>Sukupuoli <select name="sukupuoli"></select></label>
       <label>Askellaji <select name="askellaji"></select></label>
+      <label>Kuvat <select name="kuvat"><option value="">Parhaat</option><option value="kaikki">Kaikki kuvat</option></select></label>
       <button class="btn" type="button" id="reset">Tyhjennä</button>
     </form>
     <div class="chips" id="chips"></div>

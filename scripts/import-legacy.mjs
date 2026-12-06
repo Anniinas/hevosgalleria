@@ -82,7 +82,7 @@ for (const [gid, source] of Object.entries(src.galleries)) {
   const g = {
     id: gid,
     ...meta,
-    credit: ctx.GALLERY_LICENSE?.credit || 'Tilli (VRL-00406)',
+    credit: ctx.GALLERY_LICENSE?.credit || 'Anniina Sipria',
     entries,
   };
   saveGallery(g);

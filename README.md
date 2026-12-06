@@ -6,7 +6,7 @@ Kilpailukuvien galleriat ja kuvahaku: hae kuvia lajin, vuoden, rodun, värin, su
 - **Tiedot** (ryhmittely, askellajit, hevosten tiedot) ovat tässä repossa JSON-tiedostoina.
 - **Sivusto** (`site/`) on staattinen ja julkaistaan Azure Static Web Appsiin GitHub Actionsilla: https://galleria.tallinurkka.eu
 
-Kuvat: Tilli (VRL-00406), lisenssi [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.fi).
+Kuvat: Anniina Sipria, lisenssi [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.fi).
 
 ## Rakenne
 
@@ -36,7 +36,7 @@ site/                   julkaistava sivusto (index, galleria, haku)
   "discipline": "Lännenratsastus",
   "place": "Hyvinkää",
   "cover": "DSC03491.jpg",
-  "credit": "Tilli (VRL-00406)",
+  "credit": "Anniina Sipria",
   "entries": [
     {
       "horse": "jr-sunstar",
@@ -53,6 +53,12 @@ site/                   julkaistava sivusto (index, galleria, haku)
 ```
 
 Kolmas kenttä `"v"` tarkoittaa pystykuvaa (merkitään automaattisesti).
+
+Valinnaiset gallerian kentät:
+- `"species": "koira"` – muu eläin kuin hevonen (oletus hevonen). Nimettömät yksilöt ovat "Koira N", ja hakusuodattimen värit ovat omana ryhmänään. Annetaan `npm run add` -komennolle valitsimella `--species koira`.
+- `"best": ["DSC….jpg", …]` – parhaat kuvat. Galleria ja haku näyttävät oletuksena vain nämä, ja valinta "Kuvat: Kaikki kuvat" (`?kuvat=kaikki`) näyttää loput. Ilman listaa näytetään kaikki kuvat.
+
+Liikkeen koodi koirille: `s` seisoo (askellajien lisäksi `r` ravi ja `-` lähikuva).
 
 Askellajit: `t` tölt, `r` ravi, `k` käynti, `l` laukka, `h` hyppy, `p` passi, `-` lähikuva.
 

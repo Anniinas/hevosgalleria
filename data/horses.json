@@ -300,6 +300,566 @@
     "color": "Ruunikko",
     "unnamed": true
   },
+  "2026-05-16-royal-canin-show-tuomarinkartano-a": {
+    "name": "Koira 1",
+    "species": "koira",
+    "breed": "Borzoi",
+    "color": "Valkoinen, punaiset laikut",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-aa": {
+    "name": "Koira 27",
+    "species": "koira",
+    "breed": "Walesinspringerspanieli",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-ab": {
+    "name": "Koira 28",
+    "species": "koira",
+    "breed": "Walesinspringerspanieli",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-ac": {
+    "name": "Koira 29",
+    "species": "koira",
+    "breed": "Walesinspringerspanieli",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-ad": {
+    "name": "Koira 30",
+    "species": "koira",
+    "breed": "Walesinspringerspanieli",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-ae": {
+    "name": "Koira 31",
+    "species": "koira",
+    "breed": "Walesinspringerspanieli",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-af": {
+    "name": "Koira 32",
+    "species": "koira",
+    "breed": "Walesinspringerspanieli",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-ag": {
+    "name": "Koira 33",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Sinikimo",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-ah": {
+    "name": "Koira 34",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Musta",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-ai": {
+    "name": "Koira 35",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Sinikimo",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-aj": {
+    "name": "Koira 36",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Oranssikimo",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-ak": {
+    "name": "Koira 37",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Sinikimo",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-al": {
+    "name": "Koira 38",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Musta",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-am": {
+    "name": "Koira 39",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Musta",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-an": {
+    "name": "Koira 40",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Musta",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-ao": {
+    "name": "Koira 41",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Sinikimo",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-ap": {
+    "name": "Koira 42",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Oranssikimo",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-aq": {
+    "name": "Koira 43",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Oranssikimo",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-ar": {
+    "name": "Koira 44",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Musta-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-as": {
+    "name": "Koira 45",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Sinikimo",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-at": {
+    "name": "Koira 46",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Musta-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-au": {
+    "name": "Koira 47",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Sinikimo",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-av": {
+    "name": "Koira 48",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Musta",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-aw": {
+    "name": "Koira 49",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Musta",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-ax": {
+    "name": "Koira 50",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Sinikimo",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-ay": {
+    "name": "Koira 51",
+    "species": "koira",
+    "breed": "Englanninkockerspanieli",
+    "color": "Sinikimo",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-b": {
+    "name": "Koira 2",
+    "species": "koira",
+    "breed": "Borzoi",
+    "color": "Kerma",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-c": {
+    "name": "Koira 3",
+    "species": "koira",
+    "breed": "Borzoi",
+    "color": "Valkoinen, vaaleat laikut",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-d": {
+    "name": "Koira 4",
+    "species": "koira",
+    "breed": "Borzoi",
+    "color": "Valkoinen, punainen laikku",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-e": {
+    "name": "Koira 5",
+    "species": "koira",
+    "breed": "Borzoi",
+    "color": "Valkoinen, vaalea laikku",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-f": {
+    "name": "Koira 6",
+    "species": "koira",
+    "breed": "Borzoi",
+    "color": "Valkoinen, musta laikku",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-g": {
+    "name": "Koira 7",
+    "species": "koira",
+    "breed": "Borzoi",
+    "color": "Valkoinen, punaiset laikut",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-h": {
+    "name": "Koira 8",
+    "species": "koira",
+    "breed": "Borzoi",
+    "color": "Valkoinen, mustat laikut",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-i": {
+    "name": "Koira 9",
+    "species": "koira",
+    "breed": "Englanninspringerspanieli",
+    "color": "Maksa-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-j": {
+    "name": "Koira 10",
+    "species": "koira",
+    "breed": "Englanninspringerspanieli",
+    "color": "Maksa-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-k": {
+    "name": "Koira 11",
+    "species": "koira",
+    "breed": "Englanninspringerspanieli",
+    "color": "Maksa-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-l": {
+    "name": "Koira 12",
+    "species": "koira",
+    "breed": "Englanninspringerspanieli",
+    "color": "Maksa-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-m": {
+    "name": "Koira 13",
+    "species": "koira",
+    "breed": "Englanninspringerspanieli",
+    "color": "Maksa-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-n": {
+    "name": "Koira 14",
+    "species": "koira",
+    "breed": "Englanninspringerspanieli",
+    "color": "Maksa-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-o": {
+    "name": "Koira 15",
+    "species": "koira",
+    "breed": "Englanninspringerspanieli",
+    "color": "Maksa-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-p": {
+    "name": "Koira 16",
+    "species": "koira",
+    "breed": "Englanninspringerspanieli",
+    "color": "Maksa-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-q": {
+    "name": "Koira 17",
+    "species": "koira",
+    "breed": "Englanninspringerspanieli",
+    "color": "Maksa-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-r": {
+    "name": "Koira 18",
+    "species": "koira",
+    "breed": "Englanninspringerspanieli",
+    "color": "Maksa-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-s": {
+    "name": "Koira 19",
+    "species": "koira",
+    "breed": "Englanninspringerspanieli",
+    "color": "Maksa-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-t": {
+    "name": "Koira 20",
+    "species": "koira",
+    "breed": "Englanninspringerspanieli",
+    "color": "Maksa-valkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-u": {
+    "name": "Koira 21",
+    "species": "koira",
+    "breed": "Walesinspringerspanieli",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-v": {
+    "name": "Koira 22",
+    "species": "koira",
+    "breed": "Walesinspringerspanieli",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-w": {
+    "name": "Koira 23",
+    "species": "koira",
+    "breed": "Walesinspringerspanieli",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-x": {
+    "name": "Koira 24",
+    "species": "koira",
+    "breed": "Walesinspringerspanieli",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-y": {
+    "name": "Koira 25",
+    "species": "koira",
+    "breed": "Walesinspringerspanieli",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-16-royal-canin-show-tuomarinkartano-z": {
+    "name": "Koira 26",
+    "species": "koira",
+    "breed": "Walesinspringerspanieli",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-a": {
+    "name": "Koira 1",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-aa": {
+    "name": "Koira 26",
+    "species": "koira",
+    "breed": "Englanninsetteri",
+    "color": "Oranssibelton",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-ab": {
+    "name": "Koira 27",
+    "species": "koira",
+    "breed": "Englanninsetteri",
+    "color": "Sinibelton",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-ac": {
+    "name": "Koira 28",
+    "species": "koira",
+    "breed": "Englanninsetteri",
+    "color": "Oranssibelton",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-ad": {
+    "name": "Koira 29",
+    "species": "koira",
+    "breed": "Englanninsetteri",
+    "color": "Sinibelton",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-b": {
+    "name": "Koira 2",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-c": {
+    "name": "Koira 3",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-d": {
+    "name": "Koira 4",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-e": {
+    "name": "Koira 5",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-f": {
+    "name": "Koira 6",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-g": {
+    "name": "Koira 7",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-g1": {
+    "name": "Koira 17",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-h": {
+    "name": "Koira 8",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-i": {
+    "name": "Koira 9",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-j": {
+    "name": "Koira 10",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-k": {
+    "name": "Koira 11",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-l": {
+    "name": "Koira 13",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-m": {
+    "name": "Koira 14",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-n": {
+    "name": "Koira 15",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-p": {
+    "name": "Koira 12",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-q": {
+    "name": "Koira 16",
+    "species": "koira",
+    "breed": "Irlanninsetteri",
+    "color": "Punainen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-s": {
+    "name": "Koira 18",
+    "species": "koira",
+    "breed": "Irlanninpunavalkoinen setteri",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-t": {
+    "name": "Koira 19",
+    "species": "koira",
+    "breed": "Irlanninpunavalkoinen setteri",
+    "color": "Punavalkoinen",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-u": {
+    "name": "Koira 20",
+    "species": "koira",
+    "breed": "Gordoninsetteri",
+    "color": "Musta-ruskea",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-v": {
+    "name": "Koira 21",
+    "species": "koira",
+    "breed": "Gordoninsetteri",
+    "color": "Musta-ruskea",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-w": {
+    "name": "Koira 22",
+    "species": "koira",
+    "breed": "Gordoninsetteri",
+    "color": "Musta-ruskea",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-x": {
+    "name": "Koira 23",
+    "species": "koira",
+    "breed": "Gordoninsetteri",
+    "color": "Musta-ruskea",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-y": {
+    "name": "Koira 24",
+    "species": "koira",
+    "breed": "Gordoninsetteri",
+    "color": "Musta-ruskea",
+    "unnamed": true
+  },
+  "2026-05-17-royal-canin-show-tuomarinkartano-z": {
+    "name": "Koira 25",
+    "species": "koira",
+    "breed": "Englanninsetteri",
+    "color": "Oranssibelton",
+    "unnamed": true
+  },
   "a-s-reina": {
     "name": "A.S. Reina",
     "breed": "Poni",
