@@ -860,6 +860,330 @@
     "color": "Oranssibelton",
     "unnamed": true
   },
+  "2026-12-12-helsinki-winner-messukeskus-a": {
+    "name": "Koira 1",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Maksa-ruskea",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-aa": {
+    "name": "Koira 27",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-ab": {
+    "name": "Koira 28",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-ac": {
+    "name": "Koira 29",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-ad": {
+    "name": "Koira 30",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-ae": {
+    "name": "Koira 31",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "color": "Musta-valkoinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-af": {
+    "name": "Koira 32",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "color": "Valkoinen, mustat laikut",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-ag": {
+    "name": "Koira 33",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "color": "Musta-valkoinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-ah": {
+    "name": "Koira 34",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "color": "Musta-valkoinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-ai": {
+    "name": "Koira 35",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "color": "Valkoinen, mustat laikut",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-aj": {
+    "name": "Koira 36",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "color": "Kerma-valkoinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-ak": {
+    "name": "Koira 37",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "color": "Musta-valkoinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-al": {
+    "name": "Koira 38",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "color": "Musta-valkoinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-am": {
+    "name": "Koira 39",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "color": "Ruskea-valkoinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-an": {
+    "name": "Koira 40",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "color": "Musta-valkoinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-ao": {
+    "name": "Koira 41",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "breedUncertain": true,
+    "color": "Valkoinen, punaiset laikut",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-ap": {
+    "name": "Koira 42",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "color": "Kerma",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-aq": {
+    "name": "Koira 43",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "color": "Valkoinen, mustat laikut",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-ar": {
+    "name": "Koira 44",
+    "species": "koira",
+    "breed": "Jakutianlaika",
+    "color": "Valkoinen, ruskea pää",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-b": {
+    "name": "Koira 2",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Maksa",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-c": {
+    "name": "Koira 3",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Maksa",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-d": {
+    "name": "Koira 4",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Maksa",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-e": {
+    "name": "Koira 5",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Musta",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-f": {
+    "name": "Koira 6",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Maksa",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-g": {
+    "name": "Koira 7",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Maksa",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-h": {
+    "name": "Koira 8",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Maksa",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-i": {
+    "name": "Koira 9",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Maksa-ruskea",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-j": {
+    "name": "Koira 10",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Maksa",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-k": {
+    "name": "Koira 11",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Maksa",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-l": {
+    "name": "Koira 12",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Maksa",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-m": {
+    "name": "Koira 13",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Maksa-ruskea",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-n": {
+    "name": "Koira 14",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Musta",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-o": {
+    "name": "Koira 15",
+    "species": "koira",
+    "breed": "Kenttäspanieli",
+    "color": "Maksa",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-p": {
+    "name": "Koira 16",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-q": {
+    "name": "Koira 17",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-r": {
+    "name": "Koira 18",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-s": {
+    "name": "Koira 19",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-t": {
+    "name": "Koira 20",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-u": {
+    "name": "Koira 21",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-v": {
+    "name": "Koira 22",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-w": {
+    "name": "Koira 23",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-x": {
+    "name": "Koira 24",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-y": {
+    "name": "Koira 25",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
+  "2026-12-12-helsinki-winner-messukeskus-z": {
+    "name": "Koira 26",
+    "species": "koira",
+    "breed": "Suomenajokoira",
+    "breedUncertain": true,
+    "color": "Kolmivärinen",
+    "unnamed": true
+  },
   "a-s-reina": {
     "name": "A.S. Reina",
     "breed": "Poni",
